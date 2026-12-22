@@ -4,7 +4,7 @@
  Trabajo actualmente en **G2M TECHNOLOGY GROUP**
  
 ## ¿Quién soy? 
-Soy un **Programador _Fullstack_** de 20 años que busca trabajo como **Desarrollador**
+Soy un **Programador _Fullstack_** de 22 años que busca trabajo como **Desarrollador**
 
 Recientemente me gradué del curso de Full Stack Developer en Henry, donde adquirí habilidades en tecnologías como JavaScript, React-Redux, Express, Sequelize y más.
 
