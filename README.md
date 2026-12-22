@@ -1,7 +1,7 @@
  # Hola! Mi nombre es Gonzalo Tomasin
  ### También conocido como tomasindor en GitHub 
 
- Busco alguna pasantia o empresa que ofrezca un bootcamp
+ Trabajo actualmente en **G2M TECHNOLOGY GROUP**
  
 ## ¿Quién soy? 
 Soy un **Programador _Fullstack_** de 20 años que busca trabajo como **Desarrollador**
