@@ -32,4 +32,4 @@ Por lo que las principales tecnologías que manejo son:
 
 [Linkedin](https://www.linkedin.com/in/gonzalo-tomasin-b96b48250/)
 
-Correo: gonzalotomasin71@gmail.com
+Correo: gonzalotomasin2004@gmail.com
